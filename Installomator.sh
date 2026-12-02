@@ -1628,7 +1628,7 @@ appautopatch4)
     appNewVersion="$(getJSONValue "$aapDetails" "build")"
     versionKey="CFBundleVersion"
     downloadURL="$(getJSONValue "$aapDetails" "url")"
-    expectedTeamID="6GBSVT64FS"
+    expectedTeamID="VRP7YQ5V7J"
     blockingProcesses=( NONE )
     ;;
 appcleaner)
